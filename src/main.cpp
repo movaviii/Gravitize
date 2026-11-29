@@ -4,7 +4,7 @@
 using namespace geode::prelude;
 
 class $modify(GravitizeEffectGameObject, EffectGameObject) {
-    void customObjectSetup(gd::vector<gd::string>& values, gd::vector<void*>& exists) {
+    void customObjectSetup(std::vector<std::string>& values, std::vector<void*>& exists) {
         constexpr size_t GRAVITY_IDX = 148;
         constexpr int GRAVITY_OBJECT_ID = 2066;
 
